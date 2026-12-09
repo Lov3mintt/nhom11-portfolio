@@ -439,6 +439,49 @@ function initIndexPage() {
       </article>
     `).join('');
   }
+
+  const homeView = document.getElementById('home-view');
+  const servicesView = document.getElementById('dich-vu');
+  const navHome = document.getElementById('nav-home-link');
+  const navServices = document.getElementById('nav-services-link');
+  const mainNav = document.getElementById('main-nav');
+
+  function toggleHomeServices(showServices) {
+    if (!homeView || !servicesView) return;
+    homeView.style.display = showServices ? 'none' : 'grid';
+    servicesView.style.display = showServices ? 'block' : 'none';
+    navHome?.classList.toggle('active', !showServices);
+    navServices?.classList.toggle('active', showServices);
+    mainNav?.classList.remove('open');
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  }
+
+  navServices?.addEventListener('click', (e) => {
+    e.preventDefault();
+    window.history.pushState({ view: 'services' }, '', '#dich-vu');
+    toggleHomeServices(true);
+  });
+
+  navHome?.addEventListener('click', (e) => {
+    if (window.location.hash === '#dich-vu') {
+      e.preventDefault();
+      window.history.pushState({ view: 'home' }, '', 'index.html');
+      toggleHomeServices(false);
+    }
+  });
+
+  document.getElementById('services-back-btn')?.addEventListener('click', () => {
+    window.history.pushState({ view: 'home' }, '', 'index.html');
+    toggleHomeServices(false);
+  });
+
+  window.addEventListener('hashchange', () => {
+    toggleHomeServices(window.location.hash === '#dich-vu');
+  });
+
+  if (window.location.hash === '#dich-vu') {
+    toggleHomeServices(true);
+  }
 }
 
 /* ==========================================================================
