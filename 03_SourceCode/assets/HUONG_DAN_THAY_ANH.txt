@@ -1,0 +1,25 @@
+====================================================================
+HƯỚNG DẪN THAY ẢNH MẪU TRONG THƯ MỤC assets/
+====================================================================
+
+Để thay ảnh thật của nhóm mà không cần sửa code HTML/JS, bạn chỉ cần
+chép ảnh mới vào thư mục assets/ và đặt TRÙNG TÊN với các file dưới đây:
+
+1. ẢNH TRANG CHỦ (HERO CAROUSEL):
+   - assets/hero-1.png  --> Ảnh slide chính ở Trang chủ (khuyên dùng tỉ lệ 16:9)
+
+2. ẢNH AVATAR THÀNH VIÊN (khuyên dùng tỉ lệ vuông 1:1):
+   - assets/son-avatar.png   --> Ảnh đại diện Nguyễn Nam Sơn (N24DCPT116)
+   - assets/minh-avatar.png  --> Ảnh đại diện Hoàng Nhật Minh (N24DCPT094)
+   - assets/an-avatar.png    --> Ảnh đại diện Trần Nguyễn Thiên Ân (N24DCPT068)
+   - assets/bao-avatar.png   --> Ảnh đại diện Hoàng Công Bảo (N24DCPT072)
+
+3. ẢNH SẢN PHẨM / DỰ ÁN MẪU CỦA TỪNG THÀNH VIÊN (khuyên dùng tỉ lệ 4:3):
+   - assets/son-sp1.png   --> Ảnh sản phẩm 1 của Sơn (dùng cho UI/UX & dự án của Sơn)
+   - assets/minh-sp1.png  --> Ảnh sản phẩm 1 của Minh (dùng cho Motion/Video & dự án của Minh)
+   - assets/an-sp1.png    --> Ảnh sản phẩm 1 của Ân (dùng cho 2D Graphic/Poster & dự án của Ân)
+   - assets/bao-sp1.png   --> Ảnh sản phẩm 1 của Bảo (dùng cho 3D/Brand Identity & dự án của Bảo)
+
+Mẹo: Nếu muốn thêm nhiều ảnh riêng cho từng dự án (ví dụ son-sp2.png, bao-sp2.png...),
+bạn mở file js/main.js và tìm từ khóa "[NOTE THAY ẢNH]" để đổi đường dẫn!
+====================================================================

@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#0b0b0d" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <title>Nhóm 11 — Portfolio Độc Bản</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body data-page="index">
+  <!-- HEADER -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand-logo">Nhóm 11</a>
+
+      <nav class="main-nav" id="main-nav">
+        <div class="nav-item">
+          <a href="index.html" class="nav-link active">Trang chủ</a>
+        </div>
+        <div class="nav-item">
+          <a href="about.html" class="nav-link">Thành viên ▾</a>
+          <div class="nav-dropdown">
+            <a href="about.html" class="dropdown-link">Tất cả thành viên</a>
+            <a href="about.html?member=son" class="dropdown-link">Nguyễn Nam Sơn</a>
+            <a href="about.html?member=minh" class="dropdown-link">Hoàng Nhật Minh</a>
+            <a href="about.html?member=an" class="dropdown-link">Trần Nguyễn Thiên Ân</a>
+            <a href="about.html?member=bao" class="dropdown-link">Hoàng Công Bảo</a>
+          </div>
+        </div>
+        <div class="nav-item">
+          <a href="detail.html" class="nav-link">Sản phẩm ▾</a>
+          <div class="nav-dropdown">
+            <a href="detail.html" class="dropdown-link">Tất cả dự án</a>
+            <a href="detail.html?member=Nguy%E1%BB%85n%20Nam%20S%C6%A1n" class="dropdown-link">Dự án của Sơn</a>
+            <a href="detail.html?member=Ho%C3%A0ng%20Nh%E1%BA%ADt%20Minh" class="dropdown-link">Dự án của Minh</a>
+            <a href="detail.html?member=Tr%E1%BA%A7n%20Nguy%E1%BB%85n%20Thi%C3%AAn%20%C3%82n" class="dropdown-link">Dự án của Ân</a>
+            <a href="detail.html?member=Ho%C3%A0ng%20C%C3%B4ng%20B%E1%BA%A3o" class="dropdown-link">Dự án của Bảo</a>
+          </div>
+        </div>
+        <div class="nav-item">
+          <a href="index.html#dich-vu" class="nav-link">Dịch vụ</a>
+        </div>
+      </nav>
+
+      <div class="header-actions">
+        <a href="contact.html" class="btn-contact-nav">Liên hệ</a>
+        <button class="mobile-menu-btn" id="mobile-menu-btn" aria-label="Menu">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <!-- MAIN CONTENT -->
+  <main class="main-content">
+    <div class="container">
+      <!-- HERO SECTION -->
+      <section class="hero-grid">
+        <div>
+          <h1 class="hero-title">Nâng tầm dấu ấn cá nhân với Portfolio độc bản</h1>
+          <p class="hero-desc">
+            Khám phá bộ sưu tập các dự án đã thực hiện bởi đội ngũ của chúng tôi. Bạn có thể xem qua các mẫu template dựng sẵn hoặc thậm chí đặt thiết kế riêng một trang portfolio mang đậm cá tính cá nhân.
+          </p>
+        </div>
+
+        <div class="hero-carousel-wrap">
+          <!-- [NOTE THAY ẢNH]: Ảnh trong carousel này được cấu hình ở biến HERO_SLIDES trong js/main.js (mặc định assets/hero-1.png) -->
+          <div class="hero-carousel">
+            <div class="carousel-track" id="hero-carousel-track"></div>
+            <button class="carousel-arrow prev" id="hero-prev" aria-label="Slide trước">‹</button>
+            <button class="carousel-arrow next" id="hero-next" aria-label="Slide sau">›</button>
+            <div class="carousel-dots" id="hero-carousel-dots"></div>
+          </div>
+          <a href="detail.html" class="btn-primary-pill">Xem chi tiết →</a>
+        </div>
+      </section>
+
+      <!-- SERVICES & PRICING SECTION -->
+      <section class="services-section" id="dich-vu">
+        <div class="section-header-center">
+          <h2 class="section-title">Dịch vụ &amp; Bảng giá</h2>
+          <p class="section-subtitle">Đặt thiết kế riêng mang đậm dấu ấn thương hiệu của bạn.</p>
+        </div>
+        <div class="services-grid" id="services-grid"></div>
+      </section>
+    </div>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="social-row">
+        <button class="social-btn" data-social="Messenger" aria-label="Messenger">
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+        </button>
+        <button class="social-btn" data-social="Instagram" aria-label="Instagram">
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+        </button>
+        <button class="social-btn" data-social="Twitter" aria-label="Twitter">
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 4s-.7 2.1-2 3.4c1.6 10-9.4 17.3-18 11.6 2.2.1 4.4-.6 6-2C3 15.5.5 9.6 3 5c2.2 2.6 5.6 4.1 9 4-.9-4.2 4-6.6 7-3.8 1.1 0 3-1.2 3-1.2z"/></svg>
+        </button>
+        <button class="social-btn" data-social="Share" aria-label="Chia sẻ">
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><line x1="8.59" y1="13.51" x2="15.42" y2="17.49"/><line x1="15.41" y1="6.51" x2="8.59" y2="10.49"/></svg>
+        </button>
+      </div>
+      <div style="font-size:0.82rem;color:#71717a;">© 2026 Nhóm 11 Portfolio Studio</div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
