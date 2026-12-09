@@ -16,7 +16,7 @@
 
       <nav class="main-nav" id="main-nav">
         <div class="nav-item">
-          <a href="index.html" class="nav-link active">Trang chủ</a>
+          <a href="index.html" class="nav-link active" id="nav-home-link">Trang chủ</a>
         </div>
         <div class="nav-item">
           <a href="about.html" class="nav-link">Thành viên ▾</a>
@@ -39,7 +39,7 @@
           </div>
         </div>
         <div class="nav-item">
-          <a href="index.html#dich-vu" class="nav-link">Dịch vụ</a>
+          <a href="index.html#dich-vu" class="nav-link" id="nav-services-link">Dịch vụ</a>
         </div>
       </nav>
 
@@ -53,8 +53,8 @@
   <!-- MAIN CONTENT -->
   <main class="main-content">
     <div class="container">
-      <!-- HERO SECTION -->
-      <section class="hero-grid">
+      <!-- HERO SECTION (TRANG CHỦ) -->
+      <section class="hero-grid" id="home-view">
         <div>
           <h1 class="hero-title">Nâng tầm dấu ấn cá nhân với Portfolio độc bản</h1>
           <p class="hero-desc">
@@ -74,10 +74,13 @@
         </div>
       </section>
 
-      <!-- SERVICES & PRICING SECTION -->
-      <section class="services-section" id="dich-vu">
+      <!-- SERVICES & PRICING VIEW (HIỆN KHI BẤM TAB DỊCH VỤ) -->
+      <section id="dich-vu" style="display:none;">
+        <div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:20px;">
+          <button type="button" class="btn-back" id="services-back-btn">← Quay lại</button>
+        </div>
         <div class="section-header-center">
-          <h2 class="section-title">Dịch vụ &amp; Bảng giá</h2>
+          <h1 class="section-title">Dịch vụ &amp; Bảng giá</h1>
           <p class="section-subtitle">Đặt thiết kế riêng mang đậm dấu ấn thương hiệu của bạn.</p>
         </div>
         <div class="services-grid" id="services-grid"></div>
